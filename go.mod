@@ -1,10 +1,10 @@
 module github.com/good-night-oppie/helios
 
-go 1.22
+go 1.25
 
 require (
 	github.com/cockroachdb/pebble v1.1.2
-	github.com/klauspost/compress v1.17.0
+	github.com/klauspost/compress v1.20.2
 	github.com/stretchr/testify v1.11.1
 	lukechampine.com/blake3 v1.4.1
 )
